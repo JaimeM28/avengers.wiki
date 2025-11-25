@@ -1,6 +1,6 @@
 # Header 
 
-##Home 
+## Home 
 [Home](Home)
 ## Body
 
