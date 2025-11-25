@@ -1,7 +1,6 @@
 # Header 
 
-## Home 
-[Home](Home)
+## [Home](Home)
 ## Body
 
 ### Footer
